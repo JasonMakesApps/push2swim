@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support for Push2Swim: build pool workouts on iPhone, review your sets, and send them to Apple Watch. Find answers and contact JasonMakesApps.">
+  <meta name="theme-color" content="#25386c">
+  <meta property="og:title" content="Push2Swim — Support">
+  <meta property="og:description" content="Help with your pool workouts, text imports and Apple Watch scheduling.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jasonmakesapps.github.io/push2swim/">
+  <meta property="og:image" content="https://jasonmakesapps.github.io/push2swim/app-icon.png">
+  <link rel="canonical" href="https://jasonmakesapps.github.io/push2swim/">
+  <link rel="icon" href="app-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Push2Swim — Support</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="Push2Swim home"><img src="app-icon.png" width="48" height="48" alt=""><span>Push2Swim<small>by JasonMakesApps</small></span></a>
+    <nav aria-label="Main navigation"><a href="./" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="heading">
+      <p class="eyebrow">PUSH2SWIM SUPPORT</p>
+      <h1 id="heading">Help for your<br>next swim.</h1>
+      <p class="intro">Build your pool session on iPhone. Check every set. Send or schedule it to the built-in Workout app on Apple Watch.</p>
+      <a class="button" href="mailto:17-born.sud@icloud.com?subject=Push2Swim%20support">Email support <span aria-hidden="true">↗</span></a>
+      <p class="contact-address"><a href="mailto:17-born.sud@icloud.com">17-born.sud@icloud.com</a></p>
+      <p class="small">Questions, problems and feature ideas are welcome.</p>
+    </section>
+    <section class="requirements" aria-labelledby="requirements-heading">
+      <h2 id="requirements-heading">Before you start</h2>
+      <p>Push2Swim requires iOS 18 or later. Sending workouts needs a paired, compatible Apple Watch running watchOS 11 or later. There is no separate Push2Swim Watch app to install.</p>
+      <p>You can build, review and save workouts on iPhone without a Watch. Apple’s Workout app manages pool length, lap counting and recording your swim.</p>
+    </section>
+    <section class="section" aria-labelledby="questions-heading">
+      <p class="eyebrow">QUICK ANSWERS</p>
+      <h2 id="questions-heading">Common questions</h2>
+      <details><summary>My workout has not appeared on Apple Watch.</summary><div class="answer"><p>Check that your Watch is paired, connected and running a supported watchOS version. Review the Health and workout-scheduling permissions you granted to Push2Swim, and check the app for an error or a pending-sync message.</p><p>Open Apple’s built-in Workout app on the Watch, rather than looking for a Push2Swim Watch app. Delivery can take time; a successful scheduling request is not proof that the Watch has already received it. If it still does not appear, email us with the message shown and your iOS/watchOS versions.</p></div></details>
+      <details><summary>Can I use metres or yards?</summary><div class="answer"><p>Yes. Choose the workout’s unit and check it in the preview before saving or sending. Each saved workout keeps its own unit; changing your default does not convert existing workouts.</p><p>For yard-based text imports, put <code>UNITS: YARDS</code> below the workout title. Keep one unit throughout the session. Your Watch still manages the actual pool length.</p></div></details>
+      <details><summary>The text import shows an error. What should I check?</summary><div class="answer"><p>Use one set per line, beginning with a whole-number distance. Put rest and repeats on separate lines, such as:</p><pre><code>MAIN
+100 free
+r20
+x4</code></pre><p>This means four 100-unit swims, each followed by 20 seconds of rest. Do not paste inline repeat shorthand such as <code>4x100</code>. The app’s Help &amp; AI section includes the full format and a prompt for your chosen assistant. Always compare the generated preview with your original workout.</p></div></details>
+      <details><summary>Do send-off times become automatic interval timers?</summary><div class="answer"><p>No. A send-off such as “on 1:45” is kept as a set note, not converted into a timed rest. Explicit rest is represented separately. Time-only sets may be estimated as distances by an external assistant, so review those conversions carefully before swimming.</p></div></details>
+      <details><summary>Do I need an AI account?</summary><div class="answer"><p>No AI account is required to use Push2Swim. You can use the visual builder or write the text yourself. If you choose an external assistant, that provider’s account requirements and privacy terms apply. Push2Swim does not send your workout to an AI service automatically.</p></div></details>
+      <details><summary>I have seen a storage-recovery notice.</summary><div class="answer"><p>Read the notice carefully. An empty replacement library does not mean your workouts have been restored. The app preserves a failed local store where possible, but recovery is not guaranteed.</p><p>Do not delete or reinstall the app to troubleshoot this: doing so could remove the preserved data. Contact support with the notice text first. Do not email your entire workout database or sensitive health information unless we have agreed a suitable way to investigate.</p></div></details>
+      <details><summary>Are my workouts synced or backed up by Push2Swim?</summary><div class="answer"><p>Push2Swim stores its library and settings locally and does not provide its own cloud-sync or online-backup service. Apple’s device backups depend on your device settings. Removing a schedule in Push2Swim is not a general command to erase previously delivered Watch or Health data.</p><p>Read the <a href="privacy.html">privacy policy</a> for more about local storage, Apple services and optional AI use.</p></div></details>
+    </section>
+    <section class="support-card section" aria-labelledby="report-heading">
+      <h2 id="report-heading">Help us understand the issue.</h2>
+      <p>When you email, please include:</p>
+      <ul><li>Your iPhone and Apple Watch models, plus iOS and watchOS versions.</li><li>Your Push2Swim version and whether the workout uses metres or yards.</li><li>What you expected, what happened, and the steps that caused it.</li><li>The exact error, or a screenshot with personal information removed.</li></ul>
+      <p>For import problems, a short, non-sensitive example of the original and generated text is helpful. Never send passwords, verification codes or unrelated health records.</p>
+      <a class="text-link" href="mailto:17-born.sud@icloud.com?subject=Push2Swim%20support">Contact 17-born.sud@icloud.com <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><p>Push2Swim · JasonMakesApps</p><a href="privacy.html">Privacy policy</a><p class="small">Apple and Apple Watch are trademarks of Apple Inc. Push2Swim is an independent app.</p></footer>
+</body>
+</html>
